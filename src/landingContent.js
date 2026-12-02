@@ -24,6 +24,9 @@ export const TESTIMONIALS = [
   { image: "/feedback/27.jpg", alt: "家長分享：一個半小時的解析，更知道如何跟孩子相處" },
   { image: "/feedback/29.jpg", alt: "家長分享：聽到女兒的貼心，眼淚控制不住" },
   { image: "/feedback/30.jpg", alt: "家長分享：完全是我女兒的樣子，也知道我已經做得很好" },
+  { image: "/feedback/33.jpg", alt: "家長分享：讓我受惠很多，更了解自己和孩子" },
+  { image: "/feedback/34.jpg", alt: "家長分享：對自己跟孩子有進一步認識，能自覺微調溝通方法" },
+  { image: "/feedback/32.jpg", alt: "家長分享：會好好仔細看看，也會再跟先生聊聊" },
   { image: "/feedback/13.jpg", alt: "客人分享：真是謝謝妳的解題", teaser: 3 },
   { image: "/feedback/14.jpg", alt: "客人分享：你好會說話，讀起來有療癒的感覺" },
   { image: "/feedback/15.jpg", alt: "客人分享：怎麼這麼厲害", teaser: 2 },
@@ -35,6 +38,7 @@ export const TESTIMONIALS = [
   { image: "/feedback/25.jpg", alt: "客人分享：諮詢前還差點下定決心離開本業，感謝老師感謝宇宙" },
   { image: "/feedback/28.jpg", alt: "客人分享：終於有人懂我的心，發現我在焦慮什麼" },
   { image: "/feedback/31.jpg", alt: "客人分享：心裡堵住的地方疏通了" },
+  { image: "/feedback/35.jpg", alt: "客人分享：有被接住的感覺" },
 ];
 
 // 關於我：頁面中段的「我懂媽媽，也懂孩子」區塊。
